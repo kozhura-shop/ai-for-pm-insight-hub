@@ -9,7 +9,6 @@
     "node": ">=20"
   },
   "scripts": {
-    "postinstall": "node scripts/check-env.js",
     "predev": "node scripts/check-env.js",
     "dev": "node --watch-path=server server/index.js",
     "prestart": "node scripts/check-env.js",
